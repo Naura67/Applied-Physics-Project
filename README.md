@@ -14,7 +14,7 @@ This repository contains research papers and numerical simulations developed as 
 [View Paper 1 (PDF)](Paper-1_Rotational-Dynamics.pdf)
 
 ### 2. Research Paper II
-[View Paper 2 (PDF)](Paper-2_Fluid Mechanics.pdf)
+[View Paper 2 (PDF)](Paper-2_Fluid-Mechanics.pdf)
 
 ---
 
